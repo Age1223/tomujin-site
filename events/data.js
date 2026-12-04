@@ -104,7 +104,20 @@ window.EVENTS = [
     start: "2026-11-28T21:00", minutes: 60, format: "online",
     place: "Онлайн", placeNote: "холбоосыг бүртгүүлсний дараа илгээнэ",
     speaker: "Б.Анунгоо, 2025 оны төгсөгч",
-    photo: "/assets/talks/anungoo/speaker.jpg",
+    photo: "/assets/talks/anungoo/speaker.jpg"
+  },
+  /* Tomujin is Talking #5 */
+  {
+    id: "speaker-05-tamir",
+    type: "speaker",
+    series: "Tomujin is Talking series",
+    title: "О.Тамир · Tsinghua University",
+    summary: "Томүжин Алтернатив сургуулийн 2023 оны төгсөгч, Tsinghua их сургуулийн оюутан О.Тамир туршлагаасаа хуваалцана.",
+    image: "/assets/events/tomujin-is-talking-05-tamir.webp",
+    start: "2026-12-05T20:00", minutes: 60, format: "online",
+    place: "Онлайн", placeNote: "холбоосыг бүртгүүлсний дараа илгээнэ",
+    speaker: "О.Тамир, 2023 оны төгсөгч",
+    photo: "/assets/talks/tamir/speaker.jpg",
     featured: true
   }
 ];
