@@ -104,7 +104,9 @@ window.EVENTS = [
     start: "2026-11-28T21:00", minutes: 60, format: "online",
     place: "Онлайн", placeNote: "холбоосыг бүртгүүлсний дараа илгээнэ",
     speaker: "Б.Анунгоо, 2025 оны төгсөгч",
-    photo: "/assets/talks/anungoo/speaker.jpg"
+    page: "/anungoo-talk", pageLabel: "Ярилцлагыг унших",
+    photo: "/assets/talks/anungoo/speaker.jpg",
+    teaser: "Хийл, Улаан Загалмайгаас Albion College хүртэл: эсээ, тэтгэлэг, Pre-Med зам, анги ангидаа юу хийх вэ."
   },
   /* Tomujin is Talking #5 */
   {
