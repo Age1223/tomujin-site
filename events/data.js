@@ -91,7 +91,9 @@ window.EVENTS = [
     start: "2026-11-21T20:00", minutes: 60, format: "online",
     place: "Онлайн", placeNote: "холбоосыг бүртгүүлсний дараа илгээнэ",
     speaker: "М.Мөнхжин, 2026 оны төгсөгч",
-    photo: "/assets/talks/munkhjin/speaker.jpg"
+    page: "/munkhjin-talk", pageLabel: "Ярилцлагыг унших",
+    photo: "/assets/talks/munkhjin/speaker.jpg",
+    teaser: "NYU Abu Dhabi-г хэрхэн сонгосон, хоббиныхоо тухай бичсэн эсээ, ганц үгийн хүч."
   },
   /* Tomujin is Talking #4 */
   {
