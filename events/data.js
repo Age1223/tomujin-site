@@ -121,7 +121,9 @@ window.EVENTS = [
     start: "2026-12-05T20:00", minutes: 60, format: "online",
     place: "Онлайн", placeNote: "холбоосыг бүртгүүлсний дараа илгээнэ",
     speaker: "О.Тамир, 2023 оны төгсөгч",
-    photo: "/assets/talks/tamir/speaker.jpg"
+    page: "/tamir-talk", pageLabel: "Ярилцлагыг унших",
+    photo: "/assets/talks/tamir/speaker.jpg",
+    teaser: "Хятадад сурах шийдвэр, хятад хэлээр хичээл үзэхийн хүнд, Цинхуагийн өргөдлийн гурван үе шат."
   },
   /* Tomujin is Talking #6 */
   {
