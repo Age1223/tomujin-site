@@ -131,7 +131,7 @@ window.EVENTS = [
     title: "Б.Хонгоржин · Duke Kunshan University",
     summary: "Томүжин Алтернатив сургуулийн 2022 оны төгсөгч, Duke Kunshan их сургуулийн 2026 оны төгсөгч Б.Хонгоржин туршлагаасаа хуваалцана.",
     image: "/assets/events/tomujin-is-talking-06-khongorzhin.webp",
-    start: "2026-12-12T20:00", minutes: 60, format: "online",
+    start: "2026-12-14T20:00", minutes: 60, format: "online",
     place: "Онлайн", placeNote: "холбоосыг бүртгүүлсний дараа илгээнэ",
     speaker: "Б.Хонгоржин, 2022 оны төгсөгч",
     photo: "/assets/talks/khongorzhin/speaker.jpg",
